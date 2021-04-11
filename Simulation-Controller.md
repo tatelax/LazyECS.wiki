@@ -2,7 +2,7 @@ The simulation controller can be the single entry-point to your entire program. 
 
 You will only ever have 1 simulation controller. The Simulation Controller derives from MonoBehaviour. It's attached to a GameObject in your scene.
 
-Create a class, inherit from Simulation Controller and initialize your worlds in that class.
+Create a class, inherit from SimulationController and initialize your worlds in that class.
 
 _Example_:
 

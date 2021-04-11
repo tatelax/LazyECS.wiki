@@ -1,6 +1,1 @@
-Entities are objects that contain components.
-
-_Example:_
-```csharp
-public class FooEntity : Entity { }
-```
+Entities are constructed classthat contain components. There are no entity types, they are just created by calling **CreateEntity()** in a given **World** and stored in a Dictionary inside that world. All entities have a unique ID which is used as the Key value in the World.

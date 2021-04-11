@@ -4,6 +4,7 @@ Systems are used to **Create** entities, **Delete** entities, and **Add/Remove**
 
 Initialize systems should be called at the start of the program (i.e. Start()/Awake()).
 
+_Example:_
 ```csharp
 using LazyECS;
 using UnityEngine;
@@ -21,6 +22,7 @@ public class FooInitializeSystem : IInitializeSystem
 
 Update systems should be called every frame (i.e. Update()).
 
+_Example:_
 ```csharp
 using LazyECS;
 using UnityEngine;
@@ -37,6 +39,7 @@ public class FooUpdateSystem : IUpdateSystem
 
 Teardown systems should be called when your program quits (i.e. OnDisable()).
 
+_Example:_
 ```csharp
 using LazyECS;
 using UnityEngine;
@@ -54,6 +57,7 @@ public class FooTeardownSystem : ITeardownSystem
 
 Cleanup systems should be called after Update systems run. These systems can be used to remove entities you no longer need. It's better to remove entities during the Cleanup phase so that loops are not manipulated while being iterated.
 
+_Example:_
 ```csharp
 using LazyECS;
 using UnityEngine;

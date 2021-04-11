@@ -4,7 +4,7 @@
 ***
 
 ### Structure
-> * [Simulation Constoller](https://github.com/tatelax/LazyECS/wiki/Simulation-Controller)
+> * [Simulation Controller](https://github.com/tatelax/LazyECS/wiki/Simulation-Controller)
 >> * [Worlds](https://github.com/tatelax/LazyECS/wiki/Worlds)
 >>> * [Features](https://github.com/tatelax/LazyECS/wiki/Features)
 >>>> * [Systems](https://github.com/tatelax/LazyECS/wiki/Systems) 

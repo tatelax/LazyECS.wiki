@@ -27,14 +27,21 @@ Vector3 pos = newEntity.Get<PositionComponent>().Value;
 * GroupType.Any - The entities in the group can contain **ANY** of the components in the array.
 
 ```csharp
-Group fooGroup = mainWorld.CreateGroup(GroupType.All, new []
+Group exampleGroup = mainWorld.CreateGroup(GroupType.All, new []
 {
 	typeof(PositionComponent),
 	typeof(HelloComponent)
 });
 ```
+## Iterate Entities in a Group
+```csharp
+foreach(Entity entity in exampleGroup.Entities)
+{
+    Debug.Log(entity);
+}
+```
 ## Check if an Entity has a Particular Component
 
 ```csharp
-newEntity.Has<PositionComponent>();
+bool hasComponent = newEntity.Has<PositionComponent>();
 ```

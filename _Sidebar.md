@@ -3,7 +3,7 @@
 
 ***
 
-### Parts
+### Structure
 * [Worlds](https://github.com/tatelax/LazyECS/wiki/Worlds)
 > * [Features](https://github.com/tatelax/LazyECS/wiki/Features)
 >> * [Systems](https://github.com/tatelax/LazyECS/wiki/Systems) 

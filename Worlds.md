@@ -1,4 +1,4 @@
-Entities, Systems, and Features exist inside of a world.
+Features exist inside of a world.
 
 _Example:_
 ```csharp

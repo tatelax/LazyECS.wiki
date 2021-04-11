@@ -1,6 +1,6 @@
 Entities, Systems, and Features exist inside of a world.
 
-__Example:__
+_Example:_
 ```csharp
 public class MainWorld : World
 {

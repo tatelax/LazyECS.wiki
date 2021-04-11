@@ -1,5 +1,3 @@
-# Entities
-
 Entities are objects that contain components.
 
 ```csharp

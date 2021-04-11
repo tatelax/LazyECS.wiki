@@ -4,7 +4,7 @@ You will only ever have 1 simulation controller. The Simulation Controller deriv
 
 Create a class, inherit from Simulation Controller and initialize your worlds in that class.
 
-Example:
+_Example_:
 
 ```csharp
 using LazyECS;

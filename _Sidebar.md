@@ -1,5 +1,5 @@
 ### Information
-* [Home]()
+* [Home](https://github.com/tatelax/LazyECS/wiki/)
 
 ***
 

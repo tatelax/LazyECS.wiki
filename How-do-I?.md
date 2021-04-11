@@ -31,5 +31,5 @@ Group fooGroup = mainWorld.CreateGroup(GroupType.All, new []
 ## Check if an Entity has a Particular Component
 
 ```csharp
-gameEntity.Has<PositionComponent>();
+newEntity.Has<PositionComponent>();
 ```

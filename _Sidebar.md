@@ -1,5 +1,5 @@
 ### Information
-[Home]()
+* [Home]()
 
 ### Parts
-[Worlds]()
+* [Worlds]()

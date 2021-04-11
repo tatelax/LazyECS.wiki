@@ -1,1 +1,1 @@
-Welcome to the LazyECS wiki!
+Welcome to the LazyECS wiki! See sidebar.

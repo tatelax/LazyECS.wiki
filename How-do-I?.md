@@ -15,6 +15,11 @@ newEntity.Add<PositionComponent>();
 ```csharp
 newEntity.Remove<PositionComponent>();
 ```
+## Get a Component's Value
+The exact syntax is up to how you decide to write your component class. The "Value" method exists in the PositionComponent class I wrote.
+```csharp
+Vector3 pos = newEntity.Get<PositionComponent>().Value;
+```
 ## Create a Group
 
 * GroupType.All - The entities in the group must contain **ALL** of the components in the array.

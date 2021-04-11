@@ -1,6 +1,6 @@
 ## Create an Entity
 
-Entities are created as part of a world. Access the world you want to create the entity in by any means you choose, such as **Dependency Injection**
+Entities are created as part of a world. Worlds can be accessed from your SimulationController singleton. You could also use dependency injection if you choose.
 
 ```csharp
 Entity newEntity = MainSimulationController.Instance.Worlds[0].CreateEntity();

@@ -3,7 +3,7 @@
 Entities are created as part of a world. Access the world you want to create the entity in by any means you choose, such as **Dependency Injection**
 
 ```csharp
-GameEntity newEntity = mainWorld.CreateEntity<GameEntity>
+Entity newEntity = MainSimulationController.Instance.Worlds[0].CreateEntity();
 ```
 ## Add a Component to an Entity
 

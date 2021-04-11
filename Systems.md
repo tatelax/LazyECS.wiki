@@ -2,7 +2,7 @@ Systems are used to **Create** entities, **Delete** entities, and **Add/Remove**
 
 ## Initialize
 
-Initialize systems should be called at the start of the program (i.e. Start()/Awake()).
+Initialize systems should be called at the start of the program (i.e. Start()/Awake()). By default, they are called in Start in the SimulationController but you could override that method in SimulationController to initialize them at a different time if you wish. This goes for all system types.
 
 _Example:_
 ```csharp

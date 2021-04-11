@@ -1,4 +1,4 @@
-Systems are organized inside of features.
+Systems are organized inside of features. They allow you to group your systems together to help your codebase scale as more functionality is added. This is their only functional purpose.
 
 _Example:_
 ```csharp

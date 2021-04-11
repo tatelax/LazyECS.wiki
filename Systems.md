@@ -1,1 +1,68 @@
-Systems
+Systems are used to **Create** entities, **Delete** entities, and **Add/Remove** components to entities. They also can contain your applications business logic.
+
+## Initialize
+
+Initialize systems should be called at the start of the program (i.e. Start()/Awake()).
+
+```csharp
+using LazyECS;
+using UnityEngine;
+
+public class FooInitializeSystem : IInitializeSystem
+{
+    public void Initialize()
+    {
+        Debug.Log("Initialized!");
+    }
+}
+```
+
+## Update
+
+Update systems should be called every frame (i.e. Update()).
+
+```csharp
+using LazyECS;
+using UnityEngine;
+
+public class FooUpdateSystem : IUpdateSystem
+{    
+    public void Update()
+    {
+        Debug.Log("Update!");
+    }
+}
+```
+## Teardown
+
+Teardown systems should be called when your program quits (i.e. OnDisable()).
+
+```csharp
+using LazyECS;
+using UnityEngine;
+
+public class FooTeardownSystem : ITeardownSystem
+{
+    public void Teardown()
+    {
+        Debug.Log("I tore down!");
+    }
+}
+```
+
+## Cleanup
+
+Cleanup systems should be called after Update systems run. These systems can be used to remove entities you no longer need. It's better to remove entities during the Cleanup phase so that loops are not manipulated while being iterated.
+
+```csharp
+using LazyECS;
+using UnityEngine;
+
+public class FooCleanupSystem : ICleanupSystem
+{   
+    public void Cleanup()
+    {
+        Debug.Log("I cleaned up!");
+    }
+}
+```

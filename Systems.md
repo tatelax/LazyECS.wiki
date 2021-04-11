@@ -1,4 +1,4 @@
-Systems are used to **Create** entities, **Delete** entities, and **Add/Remove** components to entities. They also can contain your applications business logic.
+Systems are used to **Create** entities, **Delete** entities, and **Add/Remove** components to entities. They also can contain your application's logic.
 
 ## Initialize
 

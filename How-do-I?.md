@@ -16,7 +16,7 @@ newEntity.Add<PositionComponent>();
 newEntity.Remove<PositionComponent>();
 ```
 ## Get a Component's Value
-The exact syntax is up to how you decide to write your component class. The "Value" method exists in the PositionComponent class I wrote.
+The exact syntax is up to how you decide to write your component class. The "Value" property exists in the PositionComponent class I wrote in this example.
 ```csharp
 Vector3 pos = newEntity.Get<PositionComponent>().Value;
 ```

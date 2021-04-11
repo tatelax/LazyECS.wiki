@@ -1,4 +1,3 @@
-# Features
 Systems are organized inside of features.
 ```csharp
 public class FooFeature : Feature

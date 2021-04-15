@@ -35,6 +35,45 @@ public class FooUpdateSystem : IUpdateSystem
     }
 }
 ```
+## Event
+
+Event systems allow you to execute code only when a particular component/s is added or removed from a group. For example, you could have a system which only fires when a new PlayerComponent was added to an entity, such as when a player joins a server.
+
+_Example:_
+```csharp
+using System;
+using System.Collections.Generic;
+using LazyECS;
+using LazyECS.Entity;
+using UnityEngine;
+
+namespace Systems.Client
+{
+    public class ExampleEventSystem : IEventSystem
+    {
+        public ExampleEventSystem(IWorld world)
+        {
+            Group group = world.CreateGroup(GroupType.All, new HashSet<Type>
+            {
+                typeof(ExampleComponent)
+            });
+            
+            group.OnEntityAddedEvent += GroupOnOnEntityAddedEvent;
+            group.OnEntityRemovedEvent += GroupOnOnEntityRemovedEvent;
+        }
+
+        private void GroupOnOnEntityAddedEvent(Entity entity)
+        {
+            Debug.Log($"Entity added! {entity.id}");
+        }
+
+        private void GroupOnOnEntityRemovedEvent(Entity entity)
+        {
+            Debug.Log($"Entity removed! {entity.id}");
+        }
+    }
+}
+```
 ## Teardown
 
 Teardown systems should be called when your program quits (i.e. OnDisable()).

@@ -1,4 +1,4 @@
-Components are used to store data.
+Components are used to store data. All components have a __Set__ method and a __Get__ method. How you implement that is entirely up to you.
 
 _Example (A component that stores a string value):_
 ```csharp
@@ -8,9 +8,12 @@ public class FooComponent : IComponent
 {
     public string Value { get; private set; }
     
-    public void Set(Vector3 pos) {
-        Value = pos;
+    public bool Set(object pos) {
+        Value = (Vector3)pos;
+        return true;
     }
+
+    public object Get() => Value;
 }
 ```
 

@@ -60,6 +60,12 @@ namespace Systems.Client
             
             group.OnEntityAddedEvent += GroupOnOnEntityAddedEvent;
             group.OnEntityRemovedEvent += GroupOnOnEntityRemovedEvent;
+            group.OnEntitySetEvent += GroupOnOnEntitySetEvent;
+        }
+
+        private void GroupOnOnEntitySetEvent(Entity entity)
+        {
+            Debug.Log($"Entity set! {entity.id}");
         }
 
         private void GroupOnOnEntityAddedEvent(Entity entity)

@@ -6,9 +6,11 @@ _Example:_
 ```csharp
 public class MainWorld : World
 {
-    public override void Init()
+    public override void Initialize()
     {
-        features = new Feature[]
+        base.Initialize()
+
+        Features = new Feature[]
         {
             new TestFeature()
         };

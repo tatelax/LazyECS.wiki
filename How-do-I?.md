@@ -33,6 +33,8 @@ Group exampleGroup = mainWorld.CreateGroup(GroupType.All, new []
 	typeof(HelloComponent)
 });
 ```
+_Optionally_, there is a third boolean parameter that allows you to skip checking for existing entities. This can help increase performance if a group is created at runtime at some point and you don't wish to look at all of the existing entities, only the ones created after the group is created. By default, a group is always up to date with entities in a given world regardless of if they were created after or before the group was created.
+
 ## Iterate Entities in a Group
 ```csharp
 foreach(Entity entity in exampleGroup.Entities)

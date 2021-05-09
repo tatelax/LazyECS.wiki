@@ -9,7 +9,7 @@ public class FooComponent : IComponent
     public string Value { get; private set; }
     
     public bool Set(object pos) {
-        Value = (Vector3)pos;
+        Value = (string)pos;
         return true;
     }
 

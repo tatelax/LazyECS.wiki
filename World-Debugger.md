@@ -2,4 +2,6 @@ World Debugger is an editor window which can be used to view the current active 
 
 It is accessed through ```Tools/World Debugger```
 
+_Note: Teal text represents NetworkWorld and NetworkComponents when using the LazyECS Networking Addon. This is data that is automatically synchronized across the network when the data changes._
+
 ![WorldDebugger](https://raw.githubusercontent.com/tatelax/LazyECS/master/Images/worlddebugger.png)

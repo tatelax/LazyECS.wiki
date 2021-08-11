@@ -37,7 +37,7 @@ public class FooUpdateSystem : IUpdateSystem
 ```
 ## Event
 
-Event systems allow you to execute code only when a particular component/s is added or removed from a group. For example, you could have a system which only fires when a new PlayerComponent was added to an entity, such as when a player joins a server.
+Event systems are a sort of "catchall" system type which Lazy ECS will only construct. It won't call any functions inside your class. Generally, this is used when you want to create a Group and have an event subscriber for when that group changed, hence the name Event System. For example, you could have a group which only fires when a new PlayerComponent was added to an entity, such as when a player joins a server.
 
 _Example:_
 ```csharp
@@ -56,26 +56,11 @@ namespace Systems.Client
             Group group = world.CreateGroup(GroupType.All, new HashSet<Type>
             {
                 typeof(ExampleComponent)
-            });
-            
-            group.OnEntityAddedEvent += GroupOnOnEntityAddedEvent;
-            group.OnEntityRemovedEvent += GroupOnOnEntityRemovedEvent;
-            group.OnEntitySetEvent += GroupOnOnEntitySetEvent;
+            }, EventType.Added, OnEntityUpdate);
         }
 
-        private void GroupOnOnEntitySetEvent(Entity entity)
-        {
-            Debug.Log($"Entity set! {entity.id}");
-        }
-
-        private void GroupOnOnEntityAddedEvent(Entity entity)
-        {
-            Debug.Log($"Entity added! {entity.id}");
-        }
-
-        private void GroupOnOnEntityRemovedEvent(Entity entity)
-        {
-            Debug.Log($"Entity removed! {entity.id}");
+        private void OnEntityUpdate(EventType _eventType, Entity _playerEntity, Type _component) {
+            Debug.Log("An entity was added to our group!");
         }
     }
 }

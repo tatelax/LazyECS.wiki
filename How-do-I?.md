@@ -56,6 +56,11 @@ foreach(Entity entity in exampleGroup.Entities)
 ```csharp
 bool hasComponent = newEntity.Has<PositionComponent>();
 ```
+## Get a world
+
+```csharp
+PlayerWorld playerWorld = (PlayerWorld)MainController.Instance.GetWorld<PlayerWorld>();
+```
 ## Get all entities in a world
 
 ```csharp

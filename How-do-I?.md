@@ -61,6 +61,11 @@ bool hasComponent = newEntity.Has<PositionComponent>();
 ```csharp
 PlayerWorld playerWorld = (PlayerWorld)MainController.Instance.GetWorld<PlayerWorld>();
 ```
+## Get a world's ID
+
+```csharp
+int playerWorldId = MainController.Instance.GetWorldId(PlayerWorld);
+```
 ## Get all entities in a world
 
 ```csharp

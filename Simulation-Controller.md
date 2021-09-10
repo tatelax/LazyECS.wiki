@@ -1,4 +1,4 @@
-The simulation controller can be the single entry-point to your entire program. This makes onboarding much easier and managing your code as it scales. All of your ECS related code can be accessed from this one file.
+The simulation controller is the single entry-point to your entire program. This makes onboarding much easier and managing your code as it scales. All of your ECS related code can be accessed from this one file.
 
 You will only ever have 1 simulation controller. The Simulation Controller derives from MonoBehaviour. It's attached to a GameObject in your scene.
 

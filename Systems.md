@@ -2,7 +2,7 @@ Systems are used to **Create** entities, **Delete** entities, and **Add/Remove**
 
 ## Initialize
 
-Initialize systems should be called at the start of the program (i.e. Start()/Awake()). By default, they are called in Start in the SimulationController but you could override that method in SimulationController to initialize them at a different time if you wish. This goes for all system types.
+Initialize systems are called at the start of the program (i.e. Start()/Awake()). By default, they are called in Start in the SimulationController but you could override that method in SimulationController to initialize them at a different time if you wish. This goes for all system types.
 
 _Example:_
 ```csharp
@@ -20,7 +20,7 @@ public class FooInitializeSystem : IInitializeSystem
 
 ## Update
 
-Update systems should be called every frame (i.e. Update()).
+Update systems are called every frame (by default in Unity's Update() loop).
 
 _Example:_
 ```csharp
@@ -67,7 +67,7 @@ namespace Systems.Client
 ```
 ## Teardown
 
-Teardown systems should be called when your program quits (i.e. OnDisable()).
+Teardown systems are called when your program quits (by default in OnDisable()).
 
 _Example:_
 ```csharp
@@ -85,7 +85,7 @@ public class FooTeardownSystem : ITeardownSystem
 
 ## Cleanup
 
-Cleanup systems should be called after Update systems run. These systems can be used to remove entities you no longer need. It's better to remove entities during the Cleanup phase so that loops are not manipulated while being iterated.
+Cleanup systems are called after Update systems run. These systems can be used to remove entities you no longer need. It's better to remove entities during the Cleanup phase so that loops are not manipulated while being iterated.
 
 _Example:_
 ```csharp

@@ -4,7 +4,7 @@ _Example:_
 ```csharp
 public class TestFeature : Feature
 {
-    public override void Setup()
+    public TestFeature()
     {
         Systems = new LazyECS.Systems()
             .Add(new TestInitializeSystem())

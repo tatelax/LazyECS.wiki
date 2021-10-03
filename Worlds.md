@@ -8,7 +8,7 @@ public class MainWorld : World
 {
     public override void Initialize()
     {
-        base.Initialize()
+        base.Initialize();
 
         Features = new Feature[]
         {
